@@ -47,13 +47,18 @@
 
 
 ### DISQUS
-    DISQUS_DISPLAY_COUNTS               = False                                           # DISQUS - Set to True to show comment count.
 
-    DISQUS_ID_PREFIX_SLUG               = False                                           # DISQUS - Set to true if slug is not unique.
+####Set to True to show comment count.
+    DISQUS_DISPLAY_COUNTS               = False                                           
 
-    DISQUS_NO_ID                        = False                                           # DISQUS - https://github.com/DandyDev/pelican-bootstrap3/blob/c86c0e5d66ff14ace4ab98fa3e1bb1b54c9a4de7/README.md # disqus-comments
+####Set to true if slug is not unique.
+    DISQUS_ID_PREFIX_SLUG               = False                                           
 
-    DISQUS_SITENAME                     = ''                                              # DISQUS - Specify the Disqus sitename identifier here
+#### Whether to generate a unique ID or not [?](https://github.com/DandyDev/pelican-bootstrap3/blob/c86c0e5d66ff14ace4ab98fa3e1bb1b54c9a4de7/README.md#disqus-comments)
+    DISQUS_NO_ID                        = False                                           
+
+####Specify the Disqus sitename identifier here
+    DISQUS_SITENAME                     = ''                                              
 
 
 ### PIWIK
@@ -253,10 +258,10 @@
 #### Set to True to enable Shariff social media buttons
     SHARIFF                             = False
 
-#### Set to your Shariff instance - https://github.com/heiseonline/shariff#backends
+#### Set to your Shariff instance [?](https://github.com/heiseonline/shariff#backends)
     SHARIFF_BACKEND_URL                 = ''
 
-#### The localisation to use (en, es, de, etc) https://github.com/heiseonline/shariff#options-data-attributes
+#### The localisation to use (en, es, de, etc) [?](https://github.com/heiseonline/shariff#options-data-attributes)
     SHARIFF_LANG                        = 'de'
 
 #### How to stack the buttons.
@@ -295,10 +300,10 @@
 #### Set to ‘UA-XXXX-YYYY’ to activate
     GOOGLE_ANALYTICS                    = ''
 
-#### More info: https://support.google.com/analytics/answer/2790010?hl=en
+#### [More info](https://support.google.com/analytics/answer/2790010?hl=en)
     GOOGLE_ANALYTICS_UNIVERSAL          = ''
 
-#### More info: https://support.google.com/analytics/answer/2790010?hl=en
+#### [More info](https://support.google.com/analytics/answer/2790010?hl=en)
     GOOGLE_ANALYTICS_UNIVERSAL_PROPERTY = ''
 
 
